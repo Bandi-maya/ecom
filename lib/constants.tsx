@@ -1,4 +1,4 @@
-export const apiUrl = "https://localhost:ecom-backend.logybyte.in/api";
+export const apiUrl = "http://localhost:3000/api";
 
 
 export const CURRENCY_OPTIONS = [

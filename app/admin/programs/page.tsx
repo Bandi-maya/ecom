@@ -95,7 +95,8 @@ export default function Programs() {
 
         try {
             if (editingId) {
-                const updated = await apiFetch(`/programs/${editingId}`, {
+                formData.append("id", editingId);
+                const updated = await apiFetch(`/programs`, {
                     method: "PUT",
                     data: formData,
                 });
